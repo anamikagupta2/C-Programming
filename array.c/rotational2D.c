@@ -1,0 +1,39 @@
+#include<stdio.h>
+int main()
+{
+    int r,c,i,j,k,r1,c1,r2,c2,temp;  //row1,row2,column1,coloumn2
+    scanf("%d %d",&r,&c);
+    printf("\n======================\n");
+    int first[r][c];
+    for(i=0;i<r;i++){
+        for(j=0;j<c;j++){
+            scanf("%d",&first[i][j]);
+        }
+    }
+    printf("\n======================\n");
+    for(i=0;i<r;i++){
+        for(j=0;j<c;j++){
+            printf("%d",&first[i][j]);
+        }
+    }
+    printf("\n======================\n");
+    int total = r*c;
+    for(k=0;k<total/2;k++){
+     r1=k/c;
+     c1=k%c;
+     printf("%d %d %d %d\n",r1,c1,r2,c2);
+     r2 =(total-1-k)/c;
+     c2 = (total-1-k)%c;
+     temp = first[r1][c1];
+     first[r1][c1] = first[r2][c2];
+     first[r2][c2] = temp;
+    }
+    printf("\n======================\n");
+    printf("\n======================\n");
+    for(i=0;i<r;i++){
+        for(j=0;j<c;j++){
+            printf("%d",&first[i][j]);
+        }
+        printf("\n");
+    }
+}
