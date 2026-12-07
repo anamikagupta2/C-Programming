@@ -1,0 +1,2 @@
+Aim: Experiment with auto, static, register, and extern variables.
+Concept Used: Storage Classes (auto, static, register)

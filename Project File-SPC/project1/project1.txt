@@ -1,0 +1,2 @@
+Aim: Study of C Programming Environment, Structure of C Program, Compilation and Execution Process.
+Concept: C Programming Basics, Compiler, Program Structure.
